@@ -1,0 +1,7 @@
+To find out where the heading tag is concluded, we need to look at Video 3.
+
+In this video, the teacher explains the basic structure of an HTML website and mentions the opening tag of the head section. Later on in the same video, they also talk about the closing tag of the head section.
+
+So, the heading tag would be concluded after the closing tag of the head section is mentioned.
+
+This information can be found at approximately 193 seconds into Video 3.
